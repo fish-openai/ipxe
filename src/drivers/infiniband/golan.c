@@ -2665,7 +2665,8 @@ static struct ib_device_operations golan_ib_operations;
 
 #define GOLAN_CRUSOE_RX_WQES 16
 #define GOLAN_CRUSOE_SQ_PAGES 16
-#define GOLAN_CRUSOE_SQ_WQES 64
+/* Keep software indices aligned with log_wq_sz=10 in crusoe_create_sq() */
+#define GOLAN_CRUSOE_SQ_WQES 1024
 #define GOLAN_CRUSOE_RQ_STRIDE 64
 #define GOLAN_CRUSOE_SQ_STRIDE 64
 
